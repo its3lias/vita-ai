@@ -389,13 +389,22 @@ a.s-card:hover .arr{transform:translateX(3px)}
 
 /* ---------- widths ---------- */
 @media (max-width:1100px){
-  .s-hero,.s-clone{grid-template-columns:minmax(0,1fr);gap:48px}
-  .s-nav-links{display:none}
-  .s-nav-r{margin-left:auto}
+  .s-hero,.s-clone{gap:40px}
+  .s-nav{gap:20px}
+  .s-nav-links{gap:18px}
+  .s-nav-r .s-link{display:none}
   .s-flow,.s-cards-4,.qt-stages{grid-template-columns:repeat(2,minmax(0,1fr))}
   .s-flow li:nth-child(3){border-left:0}
   .s-flow li:nth-child(n+3){border-top:1px solid var(--line2)}
   .sr-wrap{grid-template-columns:minmax(0,1fr);gap:24px}
+}
+@media (max-width:960px){
+  .s-hero,.s-clone{grid-template-columns:minmax(0,1fr);gap:48px}
+}
+@media (max-width:900px){
+  .s-nav-links{display:none}
+  .s-nav-r{margin-left:auto}
+  .s-menu-btn{display:block}
 }
 @media (max-width:760px){
   .site main>section{padding:96px 20px 72px;min-height:0}
