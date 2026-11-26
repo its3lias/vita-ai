@@ -4,6 +4,7 @@ import { LightStatement } from '@/components/site/LightStatement';
 import { SiteClose } from '@/components/site/SiteFooter';
 import { QuestionFeed, TeamExplorer } from '@/components/site/UseCases';
 import { BOOK } from '@/components/site/site-data';
+import { ProductTour } from '@/components/site/ProductTour';
 
 export const metadata: Metadata = {
   title: 'Use cases',
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 
 const BUSINESSES = [
   {
-    k: 'Online business', t: 'Coaching and course companies',
+    k: 'Online info and education', t: 'Coaching, course and info companies',
     pts: ['Setters and closers ask the Brain for objections, scripts and payment plans', 'Clients buy access to the head coach\'s clone between calls', 'Ad spend matched to the cash that actually came in'],
     href: '/login?next=%2Fdashboard%3Fdemo%3Donline', demo: 'Northline Coaching',
   },
@@ -58,6 +59,11 @@ export default function UseCases() {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="s-sec s-dark">
+        <div className="s-head"><h2>What every team works in</h2><p>The Brain sits under the tools each team uses every day. These run in both demos.</p></div>
+        <ProductTour tabs={['pipeline', 'inbox', 'tracking', 'knowledge', 'agents']} />
       </section>
 
       <SiteClose title="Start with the team that asks the most" line="A short call on which team loses the most time to questions, and what its assistant would answer first." />

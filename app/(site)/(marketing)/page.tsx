@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ProductTour } from '@/components/site/ProductTour';
 import { ProductIndex } from '@/components/site/ProductIndex';
 import { SiteClose } from '@/components/site/SiteFooter';
 import { BOOK } from '@/components/site/site-data';
@@ -110,11 +111,16 @@ export default function Home() {
           <ProductIndex />
         </section>
 
+        <section className="s-sec s-dark">
+          <div className="s-head"><h2>Inside the workspace</h2><p>The screens your team works in, running on one sample business. Click around: approve an agent, send a drafted reply, switch the dialer to AI mode.</p></div>
+          <ProductTour />
+        </section>
+
         <section className="s-sec s-demos">
           <div className="s-head"><h2>See it running on a real-looking business</h2><p>Two live demo workspaces with sample data. Sign in with the demo password to look around.</p></div>
           <div className="s-demo-row">
             <Link href="/login?next=%2Fdashboard%3Fdemo%3Donline" className="s-demo">
-              <small>Online business</small>
+              <small>Online info and education</small>
               <h3>Northline Coaching</h3>
               <p>Setters and closers, a head coach&apos;s clone clients can buy access to, and Meta ads matched to real cash.</p>
               <span>Open this demo</span>

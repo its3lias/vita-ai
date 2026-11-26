@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CloneStats } from '@/components/site/CloneStats';
 import { CloneCall } from '@/components/site/CloneCall';
 import { LightStatement } from '@/components/site/LightStatement';
 import { StepRail } from '@/components/site/StepRail';
@@ -36,7 +37,7 @@ const STEPS = [
 ];
 
 const USES = [
-  { t: 'Sells access to a coach', d: 'Clients pay to ask the head coach\'s clone between calls. Members get answers at 11pm in the coach\'s voice.', href: '/login?next=%2Fclone%3Fdemo%3Donline', k: 'Online coaching demo' },
+  { t: 'Sells access to an expert', d: 'Coaching, course and info companies sell access to the head coach\'s clone. Members get answers at 11pm in the coach\'s voice.', href: '/login?next=%2Fclone%3Fdemo%3Donline', k: 'Info and education demo' },
   { t: 'Ramps new hires faster', d: 'New reps ask the VP of Sales\'s clone how proposals and objections are handled, instead of waiting for a free slot.', href: '/login?next=%2Fclone%3Fdemo%3Dsmb', k: 'B2B services demo' },
   { t: 'Answers the team for leaders', d: 'The questions a founder gets ten times a week go to their clone, with sources the team can check.', href: '/login?next=%2Fclone', k: 'Live demo' },
 ];
@@ -62,6 +63,11 @@ export default function Clones() {
       <section className="s-sec s-dark">
         <div className="s-head"><h2>How a clone is built</h2><p>Four steps with the person being cloned. We do the build; they decide what it says.</p></div>
         <StepRail steps={STEPS} label="How a clone is built" />
+      </section>
+
+      <section className="s-sec">
+        <div className="s-head"><h2>Clone performance, every month</h2><p>Each clone has its own dashboard: what it answered, where it was unsure and what to record next, and what it earns or saves.</p></div>
+        <CloneStats />
       </section>
 
       <section className="s-sec">

@@ -14,7 +14,7 @@ const FAQ: Faq[] = [
   { topic: 'The Brain', q: 'Can people talk to it instead of typing?', a: 'Yes. Your team can type or talk to the Brain.' },
   { topic: 'AI clones', q: 'What is an AI clone?', a: 'A voice-queryable clone of a key person that answers in their own voice, from their own material, around the clock.' },
   { topic: 'AI clones', q: 'What does a clone answer from?', a: 'Only that person\'s own material, like their recorded trainings, calls and docs. Anything outside its lane is flagged for the person to review.' },
-  { topic: 'AI clones', q: 'Can a coach sell access to their clone?', a: 'Yes. In the online business demo, clients pay for access to the head coach\'s clone and ask it questions between calls.' },
+  { topic: 'AI clones', q: 'Can a coach sell access to their clone?', a: 'Yes. In the online info and education demo, clients pay for access to the head coach\'s clone and ask it questions between calls.' },
   { topic: 'AI clones', q: 'Is anyone cloned without agreeing to it?', a: 'No. The person being cloned agrees what it covers before anything is built, and reviews what it said every month.' },
   { topic: 'Security', q: 'Who can see what?', a: 'Each team gets its own assistant with strict permissions. Sales, operations and leadership each see only what they should.' },
   { topic: 'Security', q: 'Is our data used to train public models?', a: 'No. The Brain is private to your company and is never used to train public models.' },

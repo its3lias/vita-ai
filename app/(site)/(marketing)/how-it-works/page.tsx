@@ -6,6 +6,7 @@ import { StepRail } from '@/components/site/StepRail';
 import { SiteClose } from '@/components/site/SiteFooter';
 import { BOOK } from '@/components/site/site-data';
 import { ToolRow } from '@/components/site/Tools';
+import { ProductTour } from '@/components/site/ProductTour';
 
 export const metadata: Metadata = {
   title: 'How it works',
@@ -31,12 +32,6 @@ const ROLLOUT = [
   },
 ];
 
-const MODULES = [
-  { t: 'AI clones', d: 'A key person, answering in their own voice around the clock.', href: '/clones' },
-  { t: 'AI CRM', d: 'Pipeline, inbox, calendars and a dialer, built around your sales process.', href: '/login?next=%2Fcrm' },
-  { t: 'AI team', d: 'Agents that score leads, chase follow-ups and ask before anything they can\'t undo.', href: '/login?next=%2Fagents' },
-  { t: 'Tracking', d: 'Revenue, cash and every rep\'s numbers, pulled from your tools.', href: '/login?next=%2Fdashboard' },
-];
 
 export default function HowItWorks() {
   return (
@@ -65,15 +60,8 @@ export default function HowItWorks() {
       </section>
 
       <section className="s-sec">
-        <div className="s-head"><h2>Modules built on the Brain</h2><p>Each one is running in the live demo.</p></div>
-        <div className="s-cards s-cards-4">
-          {MODULES.map(m => (
-            <Link key={m.t} href={m.href} className="s-card">
-              <h3>{m.t}</h3><p>{m.d}</p>
-              <span className="s-go">{m.href === '/clones' ? 'See AI clones' : 'Open it in the demo'} <svg className="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" /></svg></span>
-            </Link>
-          ))}
-        </div>
+        <div className="s-head"><h2>Modules built on the Brain</h2><p>Each one is running in the live demo. Try them here first.</p></div>
+        <ProductTour tabs={['agents', 'pipeline', 'inbox', 'dialer', 'tracking', 'calendar']} />
       </section>
 
       <SiteClose title="See it built on your own material" line="A short call on your tools and teams, and what the Brain would answer first." />

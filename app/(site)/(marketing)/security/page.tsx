@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Autonomy } from '@/components/site/Autonomy';
 import { LightStatement } from '@/components/site/LightStatement';
 import { PermissionMatrix } from '@/components/site/PermissionMatrix';
 import { SiteClose } from '@/components/site/SiteFooter';
@@ -52,6 +53,11 @@ export default function Security() {
         <div className="s-cards">
           {GUARDS.map(g => <div key={g.t} className="s-card s-card-still"><h3>{g.t}</h3><p>{g.d}</p></div>)}
         </div>
+      </section>
+
+      <section className="s-sec">
+        <div className="s-head"><h2>Autonomy you set per agent</h2><p>Every agent on the AI team has the same three settings. Pick one to see what the Show-Rate agent does with a reschedule and a refund.</p></div>
+        <Autonomy />
       </section>
 
       <SiteClose title="Walk through permissions with us" line="A short call on your teams and sources, and who should see what." />

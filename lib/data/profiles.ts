@@ -49,7 +49,7 @@ const mix = (...parts: [number, number][]) => parts.flatMap(([n, v]) => Array(n)
 
 const ONLINE: Profile = {
   meta: {
-    id: 'online', label: 'Online business',
+    id: 'online', label: 'Online info and education',
     labels: { setter: 'Setter', setters: 'Setters', closer: 'Closer', closers: 'Closers', dms: 'DMs' },
     platform: 'Meta', platform2: 'TikTok', adsTool: 'Ads Manager', payments: 'Stripe', crm: 'GoHighLevel',
     offers: [{ key: 'intro', name: 'Intro', price: '$2K', value: 2000 }, { key: 'core', name: 'Core', price: '$3K', value: 3000 }, { key: 'premium', name: 'Premium', price: '$4.5K and up', value: 4500 }],
