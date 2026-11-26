@@ -8,3 +8,6 @@ node_modules
 .DS_Store
 .claude/settings.local.json
 .next-*
+.agents/
+.claude/skills/design-taste-frontend
+skills-lock.json

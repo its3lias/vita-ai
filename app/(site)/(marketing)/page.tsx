@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import { ProductIndex } from '@/components/site/ProductIndex';
+import { SiteClose } from '@/components/site/SiteFooter';
+import { BOOK } from '@/components/site/site-data';
 import { BrainPreview } from '@/components/site/BrainPreview';
 import { RoleTabs } from '@/components/site/RoleTabs';
 
-const BOOK = 'https://vitaclone-ai.vercel.app/book';
 
 const SCATTER = ['Slack thread', 'Drive doc', 'Call recording', 'SOP, old version', 'Someone\'s head', 'Spreadsheet', 'Email chain', 'Meeting notes', 'Training video', 'CRM notes', 'Policy PDF', 'Voice memo'];
 
@@ -13,14 +15,6 @@ const COMPARE: [string, string, string][] = [
   ['How you get it', 'A blank chat box', 'Built into your workflows and implemented for you'],
 ];
 
-const BUILT_ON: [string, string][] = [
-  ['AI clones', 'A clone of a key person that answers in their own voice, from their own material, around the clock.'],
-  ['New-hire training', 'New hires ask the Brain or a director\'s clone instead of waiting for someone to be free.'],
-  ['AI team', 'Agents that do the tracking, score every lead, chase follow-ups and ask before anything they cannot undo.'],
-  ['AI CRM', 'A pipeline, inbox, calendars and dialer designed around your sales process instead of a generic template.'],
-  ['Custom GPTs', 'Like ChatGPT or Claude built for your company. It stays inside the company, and guardrails block what you don\'t want answered.'],
-  ['Tracking', 'Revenue, cash and every rep\'s numbers pulled from your tools, with no manual reporting.'],
-];
 
 const FAQ: [string, string][] = [
   ['What can it learn from?', 'Your docs, SOPs, call recordings, Slack, Drive, trainings and CRM. We connect the sources you already use, and new material is picked up as it is added.'],
@@ -33,28 +27,12 @@ const FAQ: [string, string][] = [
 
 export default function Home() {
   return (
-    <div className="site">
-      <a href="#main" className="skip">Skip to content</a>
-      <header className="s-nav">
-        <Link href="/" className="s-brand"><span className="logo">V</span>Vita AI</Link>
-        <nav aria-label="Sections">
-          <a href="#clones">AI Clones</a>
-          <a href="#teams">Use cases</a>
-          <a href="#how">How it works</a>
-          <a href="#security">Security</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-        <div className="s-nav-r">
-          <Link href="/login" className="s-link">Sign in</Link>
-          <a href={BOOK} className="sbtn pri">Book a demo</a>
-        </div>
-      </header>
-
-      <main id="main">
-        <section className="s-hero">
+    <>
+      
+        <section className="s-hero s-enter">
           <div className="s-hero-t">
-            <h1>Your company&apos;s AI brain</h1>
-            <p className="s-lede">Vita AI turns everything your company knows into a private AI your whole team can ask, and that actually does the work.</p>
+            <h1><span className="ln">Your company&apos;s</span> <span className="ln">AI brain</span></h1>
+            <p className="s-lede">Vita AI turns everything your company knows into a private AI your whole team can ask, and that does the work: answers with sources, AI clones of your key people, and a CRM run by AI agents.</p>
             <div className="s-ctas">
               <a href={BOOK} className="sbtn pri">Book a demo</a>
               <Link href="/login" className="sbtn">Open the live demo</Link>
@@ -84,10 +62,10 @@ export default function Home() {
             <p>Questions your team could ask on day one.</p>
           </div>
           <RoleTabs />
-          <p className="s-cap">Illustrative. Answers are written from your own material, with the sources attached.</p>
+          <Link href="/use-cases" className="s-more">See every team&apos;s use cases</Link>
         </section>
 
-        <section className="s-sec" id="how">
+        <section className="s-sec s-dark" id="how">
           <div className="s-head">
             <h2>One system that knows your business</h2>
             <p>We build it and implement it end to end, so you don&apos;t have to figure out AI on your own.</p>
@@ -98,6 +76,7 @@ export default function Home() {
             <li><small>Role-based bots</small><h3>Sales, ops, leadership</h3><p>Each team gets its own assistant. Strict permissions mean each sees only what it should.</p></li>
             <li><small>Custom modules</small><h3>Built for how you work</h3><p>Tools on top of the Brain, like an AI CRM shaped around your sales process.</p></li>
           </ol>
+          <Link href="/how-it-works" className="s-more">See how it works, step by step</Link>
         </section>
 
         <section className="s-sec">
@@ -110,12 +89,12 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="s-sec s-clone" id="clones">
+        <section className="s-sec s-clone s-dark" id="clones">
           <div className="s-clone-t">
             <small className="s-kick">Our first rollout</small>
             <h2>Clone the people everyone needs</h2>
             <p>An AI clone answers in their place, in their own voice, from their own material, around the clock. Coaches sell access to theirs. Sales teams ramp new hires on a director&apos;s.</p>
-            <Link href="/login?next=%2Fclone" className="sbtn">Try a clone in the demo</Link>
+            <Link href="/clones" className="sbtn">See how AI clones work</Link>
           </div>
           <figure className="s-clone-v" aria-label="Example of a director's clone answering a new hire by voice">
             <div className="cv-h"><span className="av">DB</span><div><b>Director clone</b><small>Available around the clock</small></div></div>
@@ -127,10 +106,8 @@ export default function Home() {
         </section>
 
         <section className="s-sec">
-          <div className="s-head"><h2>The Brain is the base. Everything else is built on it.</h2></div>
-          <dl className="s-grid">
-            {BUILT_ON.map(([t, d]) => <div key={t}><dt>{t}</dt><dd>{d}</dd></div>)}
-          </dl>
+          <div className="s-head"><h2>Everything Vita AI runs on one Brain</h2><p>Each part is live in the demo workspace.</p></div>
+          <ProductIndex />
         </section>
 
         <section className="s-sec s-demos">
@@ -158,6 +135,7 @@ export default function Home() {
             <div><h3>Role-based access</h3><p>Every source is permissioned by role. Anything marked for one team is invisible to every other assistant.</p></div>
             <div><h3>Never trains public models</h3><p>Your material is never used to train public AI models.</p></div>
           </div>
+          <Link href="/security" className="s-more">See how permissions work</Link>
         </section>
 
         <section className="s-sec" id="faq">
@@ -165,20 +143,10 @@ export default function Home() {
           <div className="s-faq">
             {FAQ.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
           </div>
+          <Link href="/faq" className="s-more">See all questions</Link>
         </section>
 
-        <section className="s-end">
-          <h2>Find out what your company would know if everyone could reach it</h2>
-          <p>A short demo on your business, and an honest answer on whether a company brain makes sense for you.</p>
-          <div className="s-ctas"><a href={BOOK} className="sbtn pri">Book a demo</a><Link href="/login" className="sbtn">Open the live demo</Link></div>
-        </section>
-      </main>
-
-      <footer className="s-foot">
-        <span className="s-brand"><span className="logo">V</span>Vita AI</span>
-        <span>Your company&apos;s AI brain</span>
-        <Link href="/login">Sign in</Link>
-      </footer>
-    </div>
+        <SiteClose title="Find out what your company would know if everyone could reach it" line="A short demo on your business, and a straight answer on whether a company brain fits it." />
+    </>
   );
 }
