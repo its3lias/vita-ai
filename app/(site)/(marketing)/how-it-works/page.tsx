@@ -54,6 +54,18 @@ export default function HowItWorks() {
         <QuestionTrace />
       </section>
 
+      <section className="s-sec s-ads">
+        <div className="s-ads-t">
+          <div className="s-head"><h2>Ad spend matched to real cash</h2><p>Vita pulls spend from your ad platforms on every sync and matches each lead to the CRM contact and the payment, so you see what each channel actually brings in.</p></div>
+          <ToolRow slugs={['meta', 'tiktok', 'googleads', 'youtube']} />
+        </div>
+        <ul className="s-ads-l">
+          <li><b>Leads the platforms over-count</b><span>Duplicates and fake contacts are removed before cost per lead is worked out. In the demo, Meta reports about 40% more leads than the CRM shows.</span></li>
+          <li><b>Cash, not clicks</b><span>Every campaign is traced to the calls it booked, the deals it closed and the cash that landed in Stripe.</span></li>
+          <li><b>Budget moved to what closes</b><span>The Ads Optimizer agent suggests where to move spend, and asks before it changes anything.</span></li>
+        </ul>
+      </section>
+
       <section className="s-sec">
         <div className="s-head"><h2>Rollout in four steps</h2><p>We build it and implement it end to end. Your team keeps working in the tools it has.</p></div>
         <StepRail steps={ROLLOUT} label="Rollout steps" />

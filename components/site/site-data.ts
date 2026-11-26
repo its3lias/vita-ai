@@ -1,4 +1,4 @@
-export const BOOK = 'https://vitaclone-ai.vercel.app/book';
+export const BOOK = '/book';
 
 export const PAGES = [
   { href: '/clones', label: 'AI Clones' },
@@ -10,6 +10,10 @@ export const PAGES = [
 
 /** Real tool icons in public/icons (Simple Icons, CC0). Trademarks of their owners. */
 export const TOOLS: { slug: string; name: string }[] = [
+  { slug: 'meta', name: 'Meta Ads' },
+  { slug: 'tiktok', name: 'TikTok Ads' },
+  { slug: 'googleads', name: 'Google Ads' },
+  { slug: 'youtube', name: 'YouTube Ads' },
   { slug: 'googledrive', name: 'Google Drive' },
   { slug: 'notion', name: 'Notion' },
   { slug: 'zoom', name: 'Zoom' },

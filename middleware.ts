@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { SESSION_COOKIE, sessionToken } from '@/lib/auth';
 
 // The marketing site and sign-in are public; everything else is the demo and needs the session cookie.
-const PUBLIC = ['/', '/clones', '/use-cases', '/how-it-works', '/security', '/faq', '/login', '/api/login', '/api/logout'];
+const PUBLIC = ['/', '/clones', '/use-cases', '/how-it-works', '/security', '/faq', '/book', '/login', '/api/login', '/api/logout', '/api/book'];
 
 export async function middleware(req: NextRequest) {
   const { pathname, searchParams } = req.nextUrl;

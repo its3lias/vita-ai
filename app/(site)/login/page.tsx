@@ -27,7 +27,7 @@ export default function Login({ searchParams }: { searchParams: { next?: string;
         </div>
         {error && <p className="login-err" id="login-err" role="alert">{error}</p>}
         <button className="sbtn pri" type="submit">Sign in</button>
-        <small>No password yet? <a href="https://vitaclone-ai.vercel.app/book">Book a demo</a> and we will send one.</small>
+        <small>No password yet? <a href="/book">Book a demo</a> and we will send one.</small>
       </form>
     </main>
   );

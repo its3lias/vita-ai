@@ -10,6 +10,10 @@ A sales demo of Vita AI: an **AI Team** of autonomous agents (lead scoring, spee
 - `/login` signs into the demo with any work email and the shared demo password. Everything else (the demo pages and `/api/ask`) needs that sign-in, enforced in `middleware.ts`.
 - The password comes from `DEMO_PASSWORD`. If it is not set, the fallback in `lib/auth.ts` is used (also listed in `.env.example`). Set your own in Vercel; changing it signs everyone out.
 
+## Booking
+
+`/book` is the site's own demo calendar: weekday slots from `components/site/booking-config.ts` (team time zone, hours, call length, how far ahead), shown in each visitor's time zone. Each booking is posted as JSON to `BOOKING_WEBHOOK_URL` (a Zapier, Make, Slack or Google Apps Script webhook). Without that variable the page refuses bookings rather than losing them.
+
 ## Two demos, two links
 
 | Link | Sample business | Story it tells |
