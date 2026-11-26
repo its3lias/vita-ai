@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const FAQ: Faq[] = [
   { topic: 'The Brain', q: 'What is the Company Brain?', a: 'One private AI that knows what your company knows. It searches your own docs, SOPs, call recordings and data, and answers in plain English with the sources attached.' },
   { topic: 'The Brain', q: 'What can it learn from?', a: 'Your docs, SOPs, call recordings, Slack, Drive, trainings and CRM. We connect the sources you already use, and new material is picked up as it is added.' },
-  { topic: 'The Brain', q: 'How is it different from ChatGPT?', a: 'ChatGPT knows the public internet and nothing about who in your company may see what. The Brain answers from your own material, respects permissions by role, and shows where each answer came from.' },
+  { topic: 'The Brain', q: 'How is it different from other AI companies?', a: 'General AI tools know the public internet and nothing about who in your company may see what. The Brain answers from your own material, respects permissions by role, and shows where each answer came from.' },
   { topic: 'The Brain', q: 'Can people talk to it instead of typing?', a: 'Yes. Your team can type or talk to the Brain.' },
   { topic: 'AI clones', q: 'What is an AI clone?', a: 'A voice-queryable clone of a key person that answers in their own voice, from their own material, around the clock.' },
   { topic: 'AI clones', q: 'What does a clone answer from?', a: 'Only that person\'s own material, like their recorded trainings, calls and docs. Anything outside its lane is flagged for the person to review.' },

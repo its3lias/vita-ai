@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ProblemCards } from '@/components/site/ProblemCards';
 import { ProductTour } from '@/components/site/ProductTour';
 import { ProductIndex } from '@/components/site/ProductIndex';
 import { SiteClose } from '@/components/site/SiteFooter';
@@ -50,11 +51,7 @@ export default function Home() {
           <ul className="s-scatter" aria-label="Where answers live today">
             {SCATTER.map(s => <li key={s}>{s}</li>)}
           </ul>
-          <div className="s-three">
-            <div><h3>Knowledge is scattered</h3><p>The answer exists somewhere. Finding it means searching three tools and then asking around anyway.</p></div>
-            <div><h3>New hires take months to ramp</h3><p>They learn by interrupting people, because how things really get done was never written down in one place.</p></div>
-            <div><h3>Your best people repeat themselves</h3><p>The people who know the most spend their day answering the same questions instead of doing the work only they can do.</p></div>
-          </div>
+          <ProblemCards />
         </section>
 
         <section className="s-sec" id="teams">
@@ -82,8 +79,8 @@ export default function Home() {
 
         <section className="s-sec">
           <div className="s-head"><h2>Not another chatbot</h2><p>It retrieves from everywhere inside your company, and we build the rest around it.</p></div>
-          <div className="s-table" role="table" aria-label="ChatGPT compared with Vita AI">
-            <div className="s-tr s-th" role="row"><span role="columnheader" /><span role="columnheader">ChatGPT</span><span role="columnheader">Vita AI</span></div>
+          <div className="s-table" role="table" aria-label="Other AI companies compared with Vita AI">
+            <div className="s-tr s-th" role="row"><span role="columnheader" /><span role="columnheader">Other AI companies</span><span role="columnheader">Vita AI</span></div>
             {COMPARE.map(([k, a, b]) => (
               <div className="s-tr" role="row" key={k}><span role="rowheader">{k}</span><span role="cell">{a}</span><span role="cell"><b>{b}</b></span></div>
             ))}
