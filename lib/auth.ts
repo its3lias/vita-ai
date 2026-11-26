@@ -7,7 +7,11 @@ export const SESSION_COOKIE = 'vita_session';
 export const USER_COOKIE = 'vita_user';
 const FALLBACK_PASSWORD = 'vita-demo-2026';
 
-export const demoPassword = () => process.env.DEMO_PASSWORD || FALLBACK_PASSWORD;
+/** Spaces and line breaks around the value are ignored: a password pasted into Vercel often picks up a trailing newline */
+export const demoPassword = () => (process.env.DEMO_PASSWORD || '').trim() || FALLBACK_PASSWORD;
+
+/** Compare what was typed with the demo password, ignoring spaces around it (mobile keyboards and autofill add them) */
+export const passwordMatches = (typed: string) => typed.trim() === demoPassword();
 
 /** The cookie holds a hash of the password, so changing the password signs everyone out */
 export async function sessionToken(password = demoPassword()) {

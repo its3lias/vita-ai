@@ -20,10 +20,10 @@ export default function Login({ searchParams }: { searchParams: { next?: string;
         <p>A live workspace with sample data: the Company Brain, AI clones, the AI team and the CRM.</p>
         <input type="hidden" name="next" value={next} />
         <div className="field"><label htmlFor="email">Work email</label>
-          <input id="email" name="email" type="email" autoComplete="email" required defaultValue={searchParams.email || ''} autoFocus={!searchParams.email} />
+          <input id="email" name="email" type="email" autoComplete="email" autoCapitalize="off" spellCheck={false} required defaultValue={searchParams.email || ''} autoFocus={!searchParams.email} />
         </div>
         <div className="field"><label htmlFor="password">Demo password</label>
-          <input id="password" name="password" type="password" autoComplete="current-password" required autoFocus={!!searchParams.email} aria-invalid={searchParams.error === 'password' || undefined} aria-describedby={error ? 'login-err' : undefined} />
+          <input id="password" name="password" type="password" autoComplete="current-password" autoCapitalize="off" autoCorrect="off" spellCheck={false} required autoFocus={!!searchParams.email} aria-invalid={searchParams.error === 'password' || undefined} aria-describedby={error ? 'login-err' : undefined} />
         </div>
         {error && <p className="login-err" id="login-err" role="alert">{error}</p>}
         <button className="sbtn pri" type="submit">Sign in</button>
