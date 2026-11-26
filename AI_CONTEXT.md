@@ -23,7 +23,7 @@ Website: https://vitaclone-ai.vercel.app (pages: home, /clones, /coaches). First
 ## Who it is for (two ideal customers, two demos)
 
 **1. Online businesses** (coaches, course creators, info businesses), roughly $80K to $250K a month, selling with setters and closers.
-- Demo link: `/?demo=online`
+- Demo link: `/dashboard?demo=online`
 - Sample company: **Northline Coaching**, online coaching, about $115K contracted and $100K cash a month.
 - Team: setters Marcus Reed, Dani Ortiz, **Jay Patel (behind target)**; closers **Ava Brooks (best closer, about 30% close rate)** and Tyler Nguyen (about 18%).
 - Channels: Paid Ads (Meta, TikTok), Cold Email (Instantly), Email (GHL), Cold Calls (Close), DMs and Organic (Instagram).
@@ -31,7 +31,7 @@ Website: https://vitaclone-ai.vercel.app (pages: home, /clones, /coaches). First
 - Offers: Intro $2K, Core $3K, Premium $4.5K and up. Payments matched in Stripe.
 
 **2. SMB and sub-enterprise companies with sales teams** (B2B services and similar), roughly $250K to $3M a month, with SDRs and account execs.
-- Demo link: `/?demo=smb`
+- Demo link: `/dashboard?demo=smb`
 - Sample company: **Ridgeline Partners**, B2B services, about $500K contracted a month.
 - Team: SDRs Ethan Cole, Maya Lin, Jordan Pierce, **Noah Kim (behind target)**; account execs **Rachel Stone (best, about 34% close rate)**, Derek Shaw, Priya Raman.
 - Channels: Paid Search and LinkedIn, Outbound Email (Apollo), Inbound and SEO (HubSpot), Cold Calls (Salesloft, Gong), Referrals and Partners.

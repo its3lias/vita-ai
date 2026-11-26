@@ -4,12 +4,18 @@ A sales demo of Vita AI: an **AI Team** of autonomous agents (lead scoring, spee
 
 **Status:** sales demo. Every number and answer comes from seeded sample content in `lib/`. Syncing and connectors are simulated. The footer always shows a "Sample data" label.
 
+## Site and sign-in
+
+- `/` is the public marketing site.
+- `/login` signs into the demo with any work email and the shared demo password. Everything else (the demo pages and `/api/ask`) needs that sign-in, enforced in `middleware.ts`.
+- The password comes from `DEMO_PASSWORD`. If it is not set, the fallback in `lib/auth.ts` is used (also listed in `.env.example`). Set your own in Vercel; changing it signs everyone out.
+
 ## Two demos, two links
 
 | Link | Sample business | Story it tells |
 |---|---|---|
-| `/?demo=online` | Northline Coaching, online coaching, about $115K a month. Setters and closers. Clone: Alex Rivera, Head Coach. | Ava is the best closer, Jay is well behind on sets, Meta over-reports leads by about 40%, clients can buy access to Alex's clone. |
-| `/?demo=smb` | Ridgeline Partners, B2B services, about $500K a month. SDRs and account execs. Clone: Dana Brooks, VP of Sales. | Rachel is the best AE, Noah is well behind on meetings, LinkedIn over-reports leads by about 40%, new hires ramp in half the time with Dana's clone. |
+| `/dashboard?demo=online` | Northline Coaching, online coaching, about $115K a month. Setters and closers. Clone: Alex Rivera, Head Coach. | Ava is the best closer, Jay is well behind on sets, Meta over-reports leads by about 40%, clients can buy access to Alex's clone. |
+| `/dashboard?demo=smb` | Ridgeline Partners, B2B services, about $500K a month. SDRs and account execs. Clone: Dana Brooks, VP of Sales. | Rachel is the best AE, Noah is well behind on meetings, LinkedIn over-reports leads by about 40%, new hires ramp in half the time with Dana's clone. |
 
 Opening a link switches the demo and remembers it. You can also switch in the settings panel.
 
@@ -94,4 +100,4 @@ Matching is the hard part, not fetching. A lead counts as "verified" when it bec
 
 ## Deploy
 
-No environment variables are required. Push to GitHub, then in Vercel choose Add New, Project, import the repo, keep the Next.js defaults and click Deploy. `ANTHROPIC_API_KEY` is optional.
+No environment variables are required, but set `DEMO_PASSWORD` in Vercel so the demo is not behind the default password. Push to GitHub, then in Vercel choose Add New, Project, import the repo, keep the Next.js defaults and click Deploy. `ANTHROPIC_API_KEY` is optional.

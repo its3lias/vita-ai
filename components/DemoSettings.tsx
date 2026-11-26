@@ -78,7 +78,7 @@ export function DemoSettingsPanel() {
               <button type="button" key={d} className={demo === d ? 'on' : ''} aria-pressed={demo === d} onClick={() => demo !== d && fill(d)}>{profileFor(d).meta.label}</button>
             ))}
           </div>
-          <small className="hint">Switching fills in that demo&apos;s sample business. Share it directly with <code>/?demo={demo}</code></small>
+          <small className="hint">Switching fills in that demo&apos;s sample business. Share it directly with <code>/dashboard?demo={demo}</code></small>
         </div>
 
         <div className="field"><label htmlFor="ds-name">Business name</label>

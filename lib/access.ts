@@ -29,9 +29,8 @@ export const canOpen = (role: string, area: Area | null) => !area || areasFor(ro
 
 /** Which area a URL belongs to */
 export function areaOf(path: string): Area | null {
-  if (path === '/') return 'org';
   const map: [string, Area][] = [
-    ['/attribution', 'attribution'], ['/team', 'team'], ['/channels', 'channels'],
+    ['/dashboard', 'org'], ['/attribution', 'attribution'], ['/team', 'team'], ['/channels', 'channels'],
     ['/brain', 'brain'], ['/clone', 'clone'], ['/knowledge', 'knowledge'], ['/agents', 'agents'],
     ['/crm/contacts', 'contacts'], ['/crm', 'pipeline'], ['/inbox', 'inbox'], ['/calendar', 'calendar'], ['/dialer', 'dialer'],
     ['/sources', 'sources'],
@@ -39,7 +38,7 @@ export function areaOf(path: string): Area | null {
   return map.find(([p]) => path.startsWith(p))?.[1] ?? null;
 }
 
-const HOME: [Area, string][] = [['org', '/'], ['team', '/team'], ['brain', '/brain'], ['agents', '/agents'], ['pipeline', '/crm'], ['contacts', '/crm/contacts']];
+const HOME: [Area, string][] = [['org', '/dashboard'], ['team', '/team'], ['brain', '/brain'], ['agents', '/agents'], ['pipeline', '/crm'], ['contacts', '/crm/contacts']];
 /** The first page a role lands on */
 export const homeFor = (role: string) => HOME.find(([a]) => canOpen(role, a))?.[1] || '/brain';
 

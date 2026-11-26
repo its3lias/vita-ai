@@ -833,3 +833,7 @@ tr.total td{border-top:1px solid var(--line2)}
 .locked p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 20px}
 .locked .sbtn{display:inline-block;padding:8px 16px;text-decoration:none}
 @media (max-width:860px){.who{flex:none;padding:4px 8px}.who-t{display:none}}
+.org-f{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.org-f .demo{margin-top:0}
+.signout{background:none;border:0;padding:0;font-family:var(--mono);font-size:11px;color:var(--faint);text-decoration:underline;text-underline-offset:3px}
+.signout:hover{color:var(--fg)}

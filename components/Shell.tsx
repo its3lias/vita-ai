@@ -39,7 +39,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const [ago, setAgo] = useState(0);
   useEffect(() => { const t = setInterval(() => setAgo(a => (a >= 59 ? 0 : a + 1)), 1000); return () => clearInterval(t); }, []);
 
-  const is = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+  const is = (href: string) => path.startsWith(href);
   let title = 'Organization';
   if (path.startsWith('/attribution')) title = 'Revenue attribution';
   else if (path.startsWith('/channels/')) title = channelBySlug(ds, path.split('/')[2])?.name || 'Channel';
@@ -91,7 +91,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </div>
         <nav className="nav">
           {(can('org') || can('attribution') || can('team')) && <div className="grp">Tracking</div>}
-          {can('org') && <Link href="/" className={is('/') ? 'on' : ''}>{Icon.overview}Organization</Link>}
+          {can('org') && <Link href="/dashboard" className={is('/dashboard') ? 'on' : ''}>{Icon.overview}Organization</Link>}
           {can('attribution') && <Link href="/attribution" className={is('/attribution') ? 'on' : ''}>{Icon.attribution}Revenue attribution</Link>}
           {can('team') && <Link href="/team" className={is('/team') ? 'on' : ''}>{Icon.team}Sales team</Link>}
           <div className="grp">Company Brain</div>
@@ -124,7 +124,10 @@ export function Shell({ children }: { children: React.ReactNode }) {
             </div>
             <GearButton />
           </div>
-          {!presenter && <span className="demo">Demo workspace</span>}
+          <div className="org-f">
+            {!presenter && <span className="demo">Demo workspace</span>}
+            <form method="post" action="/api/logout"><button type="submit" className="signout">Sign out</button></form>
+          </div>
         </div>
       </aside>
 
