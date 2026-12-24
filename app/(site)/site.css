@@ -766,3 +766,8 @@ a.s-card:hover .arr{transform:translateX(3px)}
 .pc-dms li:nth-child(3){opacity:.45}
 @media (prefers-reduced-motion:reduce){.pc-clock::after,.pc-dms li.new{animation:none}}
 @media (max-width:760px){.pc{height:168px}}
+
+/* ---------- launch film ---------- */
+.s-film video{display:block;width:100%;height:auto;background:#0a0b0d;border:1px solid var(--line2)}
+.s-film .film-vertical{display:none}
+@media (max-width:640px){.s-film .film-landscape{display:none}.s-film .film-vertical{display:block}}

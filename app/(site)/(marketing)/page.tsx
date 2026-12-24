@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { LaunchFilm } from '@/components/site/LaunchFilm';
 import { ProblemCards } from '@/components/site/ProblemCards';
 import { ProductTour } from '@/components/site/ProductTour';
 import { ProductIndex } from '@/components/site/ProductIndex';
@@ -43,6 +44,8 @@ export default function Home() {
           </div>
           <BrainPreview />
         </section>
+
+        <LaunchFilm />
 
         <section className="s-sec s-problem">
           <div className="s-head">
